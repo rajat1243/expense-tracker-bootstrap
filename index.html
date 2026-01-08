@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Expense Tracker</title>
+
+    <!-- Bootstrap CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+<div class="container mt-5">
+    <h2 class="text-center mb-4">Expense Tracker</h2>
+
+    <!-- Expense Form -->
+    <form id="expenseForm" class="card p-4 shadow">
+        <div class="mb-3">
+            <label class="form-label">Amount</label>
+            <input type="number" id="amount" class="form-control" required>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Description</label>
+            <input type="text" id="description" class="form-control" required>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Category</label>
+            <select id="category" class="form-control" required>
+                <option value="">Select</option>
+                <option>Food</option>
+                <option>Travel</option>
+                <option>Shopping</option>
+                <option>Others</option>
+            </select>
+        </div>
+
+        <button class="btn btn-primary">Add Expense</button>
+    </form>
+
+    <!-- Expense List -->
+    <table class="table table-striped table-bordered mt-4">
+        <thead class="table-dark">
+            <tr>
+                <th>Amount</th>
+                <th>Description</th>
+                <th>Category</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="expenseList"></tbody>
+    </table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
